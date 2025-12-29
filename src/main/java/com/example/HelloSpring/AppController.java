@@ -10,6 +10,6 @@ public class AppController {
 
     @GetMapping("/hello")
     public String hello() {
-        return "Hello Spring!";
+        return "Hello Spring from Spring Boot!" +  Thread.currentThread();
     }
 }
